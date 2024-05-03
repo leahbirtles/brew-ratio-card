@@ -1,0 +1,22 @@
+const controls = [...document.querySelectorAll("input")];
+const results = document.querySelector("dl");
+const preview = document.querySelector("#preview");
+function update() {
+  const [dose, ratio, bloom] = controls.map((input) =>
+    input.type === "color" ? input.value : input.valueAsNumber,
+  );
+  const water = Math.round(dose * ratio);
+  const first = Math.round(dose * bloom);
+  const second = Math.floor((water - first) / 2);
+  results.replaceChildren();
+  function row(label, value) {
+    const term = document.createElement("dt");
+    const definition = document.createElement("dd");
+    term.textContent = label;
+    definition.textContent = value;
+    results.append(term, definition);
+  }
+  row("Total water", water + " g");
+}
+
+update();
