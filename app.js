@@ -17,6 +17,7 @@ function update() {
     results.append(term, definition);
   }
   row("Total water", water + " g");
+  row("Bloom", first + " g");
 }
 
 update();
