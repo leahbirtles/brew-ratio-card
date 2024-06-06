@@ -18,6 +18,7 @@ function update() {
   }
   row("Total water", water + " g");
   row("Bloom", first + " g");
+  row("Second pour", second + " g");
 }
 
 update();
