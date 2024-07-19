@@ -20,6 +20,7 @@ function update() {
   row("Bloom", first + " g");
   row("Second pour", second + " g");
   row("Scale after second pour", first + second + " g");
+  row("Final pour", water - first - second + " g");
 }
 
 update();
