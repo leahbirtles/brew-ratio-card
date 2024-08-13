@@ -21,6 +21,7 @@ function update() {
   row("Second pour", second + " g");
   row("Scale after second pour", first + second + " g");
   row("Final pour", water - first - second + " g");
+  row("Coffee per liter", ((dose * 1000) / water).toFixed(1) + " g");
 }
 
 update();
