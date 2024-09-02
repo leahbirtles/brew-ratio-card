@@ -23,5 +23,6 @@ function update() {
   row("Final pour", water - first - second + " g");
   row("Coffee per liter", ((dose * 1000) / water).toFixed(1) + " g");
 }
+for (const input of controls) input.addEventListener("input", update);
 
 update();
