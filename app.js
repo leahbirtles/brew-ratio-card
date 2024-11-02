@@ -28,6 +28,8 @@ function update() {
   row("Scale after second pour", first + second + " g");
   row("Final pour", water - first - second + " g");
   row("Coffee per liter", ((dose * 1000) / water).toFixed(1) + " g");
+
+  preview.innerHTML = `<p>Bloom · Second · Final</p><div class="bar"><i style="width:${(100 * first) / water}%"></i><i style="width:${(100 * second) / water}%"></i></div>`;
 }
 for (const input of controls) input.addEventListener("input", update);
 
