@@ -1,0 +1,13 @@
+.bar {
+  display: flex;
+  height: 32px;
+  background: #d59558;
+  border-radius: 20px;
+  overflow: hidden;
+}
+i {
+  background: #4b291c;
+}
+i + i {
+  background: #aa5932;
+}
