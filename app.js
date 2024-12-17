@@ -32,5 +32,13 @@ function update() {
   preview.innerHTML = `<p>Bloom · Second · Final</p><div class="bar"><i style="width:${(100 * first) / water}%"></i><i style="width:${(100 * second) / water}%"></i></div>`;
 }
 for (const input of controls) input.addEventListener("input", update);
+function apply(values) {
+  controls.forEach((input, index) => (input.value = values[index]));
+  update();
+}
+document.querySelector(".buttons").addEventListener("click", (event) => {
+  const values = event.target.dataset.values;
+  if (values) apply(values.split(","));
+});
 
 update();
