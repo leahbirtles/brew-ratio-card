@@ -11,3 +11,10 @@ i {
 i + i {
   background: #aa5932;
 }
+body {
+  --accent: #873c29;
+  background: #f4ede5;
+  color: #242324;
+  font: 1rem/1.5 system-ui;
+  margin: 0;
+}
