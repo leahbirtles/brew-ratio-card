@@ -7,3 +7,9 @@ Commit dates show a synthetic demo history. They do not record actual developmen
 ## Run locally
 
 Open `index.html` in a modern browser. No build or network connection required.
+
+## Using Brew Ratio
+
+Choose a preset or edit the fields. Reset restores the opening example. Copy results uses the browser clipboard when available.
+
+Pour amounts round to whole grams. Keep the scale running through all pours. Total water is the final scale target before absorption.
