@@ -15,6 +15,11 @@ try {
   for (const [index, value] of [15, 16, 2].entries())
     await inputs.nth(index).fill(String(value));
   assert.ok((await rows.innerText()).includes("240 g"));
+  await page.getByRole("button", { name: "Single cup", exact: true }).click();
+  assert.deepEqual(
+    await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
+    ["15", "16", "2"],
+  );
 } finally {
   await browser.close();
 }
