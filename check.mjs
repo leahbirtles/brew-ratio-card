@@ -35,6 +35,8 @@ try {
     await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
     ["45", "17", "2.5"],
   );
+  await page.locator("#reset").click();
+  assert.ok((await rows.innerText()).includes("320 g"));
 } finally {
   await browser.close();
 }
