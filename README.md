@@ -13,3 +13,7 @@ Open `index.html` in a modern browser. No build or network connection required.
 Choose a preset or edit the fields. Reset restores the opening example. Copy results uses the browser clipboard when available.
 
 Pour amounts round to whole grams. Keep the scale running through all pours. Total water is the final scale target before absorption.
+
+## Browser checks
+
+With Node.js and Chrome installed, run `npm install --no-save playwright-core` then `node check.mjs`. Checks cover the initial calculation, manual edits, presets, reset, labels and narrow screens.
